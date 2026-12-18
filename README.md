@@ -1,4 +1,4 @@
-# CodeAlpha_StudentGradeTracker
+# Student-GradeTracker
 # Student Grade Tracker
 
 A Java-based Student Grade Tracker application with a Graphical User Interface (GUI), developed using Java Swing.
@@ -51,7 +51,7 @@ javac StudentGradeTrackerGUI.java
 java StudentGradeTrackerGUI
 ```
 
-## Internship Project
+
 
 Developed as part of the CodeAlpha Java Programming Internship.
 
