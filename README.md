@@ -49,9 +49,5 @@ javac StudentGradeTrackerGUI.java
 
 ```bash
 java StudentGradeTrackerGUI
-```
-
-
-
-Developed as part of the CodeAlpha Java Programming Internship.
+...........
 
